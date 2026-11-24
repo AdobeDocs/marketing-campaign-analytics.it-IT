@@ -35,7 +35,7 @@ topic_v2:
 source-git-commit: 1e187d334357fc2696b7a15796d669f9632b63cb
 workflow-type: tm+mt
 source-wordcount: '2134'
-ht-degree: 8%
+ht-degree: 10%
 ---
 # Creare modelli
 
@@ -283,7 +283,7 @@ Per pianificare l’apprendimento e il punteggio del modello:
 >[!CONTEXTUALHELP]
 >id="model_enable_cja"
 >title="Abilitare Customer Journey Analytics"
->abstract="Abilita questa impostazione per rendere i dati di punteggio disponibili per Customer Journey Analytics a scopo di reporting e analisi. Una volta attivato, devi eliminare il modello per disabilitare questa impostazione."
+>abstract="Abilita questa impostazione per rendere i dati di punteggio disponibili per Customer Journey Analytics a scopo di reporting e analisi. Una volta abilitata, sarà necessario eliminare il modello per disabilitare questa impostazione."
 
 {{release-limited-testing-section}}
 
