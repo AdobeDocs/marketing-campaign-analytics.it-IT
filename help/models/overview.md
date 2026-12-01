@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # Panoramica dei modelli
@@ -82,6 +82,8 @@ Le tattiche del funnel superiore spesso ottengono meno credito in un modello MMM
 
 * Quali tattiche mediatiche e di marketing hanno contribuito all’obiettivo superiore di funnel.
 * Quali tattiche mediatiche e di marketing hanno avuto un impatto indiretto sull’obiettivo di conversione. I pesi massimi del modello funnel sono un input per il modello funnel inferiore per dare più peso ai media e alle tattiche di marketing, se del caso.
+
+Puoi configurare la modellazione completa di funnel quando [generi un modello](#build-models).
 
 ## Creare modelli
 
@@ -170,7 +172,7 @@ Potete duplicare rapidamente un modello.
 
 1. Seleziona ![Altro](/help/assets/icons/More.svg) per un modello e dal menu di scelta rapida seleziona **[!UICONTROL Duplicate]**.
 
-Sei stato reindirizzato ai passaggi per creare un nuovo modello, con un nome proposto composto dal nome del modello originale seguito da **[!UICONTROL (Copy)] (_n_)**.
+Sei stato reindirizzato ai passaggi per creare un nuovo modello, con un nome proposto composto dal nome del modello originale seguito da **[!UICONTROL (Copy)](_n_)**.
 
 ### Modifica
 
@@ -196,7 +198,7 @@ Puoi modificare il nome, la descrizione e la pianificazione dell’apprendimento
 
      1. Selezionare **[!UICONTROL Training frequency]** dal menu a discesa: **[!UICONTROL Monthly]**, **[!UICONTROL Quarterly]**, **[!UICONTROL Yearly]** o **[!UICONTROL None]**.
 
-   * Se è abilitato il modello Full funnel, è visibile un attributo Enable full funnel disabilitato. Non puoi modificare questa impostazione.
+   * Se il modello funnel completo è abilitato, l&#39;opzione **[!UICONTROL Enable full funnel attribution]** è disabilitata. Non è possibile disattivare la modellazione completa di funnel una volta che l’opzione è abilitata su un modello.
 
    * Per [rendere i dati di punteggio disponibili per Customer Journey Analytics](build.md#customer-journey-analytics), selezionare **[!UICONTROL Enable scores for Customer Journey Analytics]**.
 
@@ -234,5 +236,5 @@ Per eliminare più modelli:
 
 1. Seleziona più modelli.
 1. Dalla barra blu delle azioni, seleziona ![Elimina](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** per eliminare i modelli.
-1. Selezionare **[!UICONTROL Delete]** nella finestra di dialogo di conferma **[!UICONTROL Delete *x *modelli]**&#x200B;per eliminare i modelli. Selezionare **[!UICONTROL Cancel]**&#x200B;per annullare.
+1. Selezionare **[!UICONTROL Delete]** nella finestra di dialogo di conferma **[!UICONTROL Delete *x *modelli]**per eliminare i modelli. Selezionare **[!UICONTROL Cancel]**per annullare.
 
